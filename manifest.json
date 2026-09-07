@@ -1,0 +1,5171 @@
+[
+ {
+  "id": "2QE4",
+  "ligands": [
+   "JJ3"
+  ],
+  "n_lig_atoms": 48,
+  "best_dist": 0.02,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.19,
+    "align_rmsd": 0.37,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.02,
+    "align_rmsd": 0.33,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.17,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.28,
+    "align_rmsd": 0.34,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.58,
+    "align_rmsd": 0.37,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.45,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2R6Y",
+  "ligands": [
+   "LLC"
+  ],
+  "n_lig_atoms": 66,
+  "best_dist": 0.04,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.43,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.18,
+    "align_rmsd": 0.42,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.04,
+    "align_rmsd": 0.45,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 3.74,
+    "align_rmsd": 0.5,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.33,
+    "align_rmsd": 0.39,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.34,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3NXO",
+  "ligands": [
+   "D2B",
+   "NDP"
+  ],
+  "n_lig_atoms": 72,
+  "best_dist": 0.05,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.55,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.26,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.05,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 1.01,
+    "align_rmsd": 0.31,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.29,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3TGE",
+  "ligands": [
+   "TGE"
+  ],
+  "n_lig_atoms": 34,
+  "best_dist": 0.1,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 24.34,
+    "align_rmsd": 0.5,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.48,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 30.56,
+    "align_rmsd": 0.45,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.1,
+    "align_rmsd": 0.45,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.48,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4LAE",
+  "ligands": [
+   "1VM",
+   "NAP"
+  ],
+  "n_lig_atoms": 76,
+  "best_dist": 0.1,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.33,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.7,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.1,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 14.51,
+    "align_rmsd": 0.35,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 1.03,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.38,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2AYR",
+  "ligands": [
+   "L4G"
+  ],
+  "n_lig_atoms": 37,
+  "best_dist": 0.11,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.22,
+    "align_rmsd": 0.32,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.18,
+    "align_rmsd": 0.35,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.44,
+    "align_rmsd": 0.31,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.11,
+    "align_rmsd": 0.46,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3C4F",
+  "ligands": [
+   "C4F"
+  ],
+  "n_lig_atoms": 36,
+  "best_dist": 0.11,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.19,
+    "align_rmsd": 0.44,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.11,
+    "align_rmsd": 0.44,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.16,
+    "align_rmsd": 0.46,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.59,
+    "align_rmsd": 0.47,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.42,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1LL9",
+  "ligands": [
+   "AXL"
+  ],
+  "n_lig_atoms": 25,
+  "best_dist": 0.13,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.84,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 12.99,
+    "align_rmsd": 0.31,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.81,
+    "align_rmsd": 0.3,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.8,
+    "align_rmsd": 0.3,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.71,
+    "align_rmsd": 0.3,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.13,
+    "align_rmsd": 0.3,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2XC3",
+  "ligands": [
+   "HEM",
+   "RT8"
+  ],
+  "n_lig_atoms": 73,
+  "best_dist": 0.13,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.58,
+    "align_rmsd": 0.53,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.19,
+    "align_rmsd": 0.49,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.13,
+    "align_rmsd": 0.51,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.47,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.5,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.13,
+    "align_rmsd": 0.49,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3LFS",
+  "ligands": [
+   "A07"
+  ],
+  "n_lig_atoms": 22,
+  "best_dist": 0.13,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.13,
+    "align_rmsd": 0.42,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.15,
+    "align_rmsd": 0.45,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.17,
+    "align_rmsd": 0.47,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.46,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 18.48,
+    "align_rmsd": 0.46,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.71,
+    "align_rmsd": 0.48,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1DIS",
+  "ligands": [
+   "BDM"
+  ],
+  "n_lig_atoms": 31,
+  "best_dist": 0.15,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.44,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.47,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.35,
+    "align_rmsd": 0.47,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.1,
+    "align_rmsd": 0.52,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.54,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.15,
+    "align_rmsd": 0.45,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2IOG",
+  "ligands": [
+   "IOG"
+  ],
+  "n_lig_atoms": 39,
+  "best_dist": 0.15,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.15,
+    "align_rmsd": 0.24,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.18,
+    "align_rmsd": 0.24,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.2,
+    "align_rmsd": 0.42,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.74,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.59,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3DFR",
+  "ligands": [
+   "MTX",
+   "NDP"
+  ],
+  "n_lig_atoms": 81,
+  "best_dist": 0.15,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.47,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.61,
+    "align_rmsd": 0.43,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.15,
+    "align_rmsd": 0.46,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.11,
+    "align_rmsd": 0.51,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.46,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.41,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3JS2",
+  "ligands": [
+   "VM1"
+  ],
+  "n_lig_atoms": 28,
+  "best_dist": 0.15,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.63,
+    "align_rmsd": 0.41,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.45,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.15,
+    "align_rmsd": 0.4,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 19.66,
+    "align_rmsd": 0.42,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.46,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.63,
+    "align_rmsd": 0.44,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1EVE",
+  "ligands": [
+   "E20"
+  ],
+  "n_lig_atoms": 28,
+  "best_dist": 0.17,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.7,
+    "align_rmsd": 0.23,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.22,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.27,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.31,
+    "align_rmsd": 0.26,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.17,
+    "align_rmsd": 0.27,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1K1J",
+  "ligands": [
+   "FD2"
+  ],
+  "n_lig_atoms": 37,
+  "best_dist": 0.17,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.32,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.17,
+    "align_rmsd": 0.27,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.29,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 22.0,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 13.94,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 13.54,
+    "align_rmsd": 0.27,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2FGI",
+  "ligands": [
+   "PD1"
+  ],
+  "n_lig_atoms": 76,
+  "best_dist": 0.17,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.63,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.48,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.48,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 17.4,
+    "align_rmsd": 0.5,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.51,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.17,
+    "align_rmsd": 0.51,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1AGW",
+  "ligands": [
+   "SU2"
+  ],
+  "n_lig_atoms": 50,
+  "best_dist": 0.18,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.41,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.22,
+    "align_rmsd": 0.43,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.23,
+    "align_rmsd": 0.4,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.43,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.18,
+    "align_rmsd": 0.37,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.22,
+    "align_rmsd": 0.38,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1YIN",
+  "ligands": [
+   "CM3"
+  ],
+  "n_lig_atoms": 35,
+  "best_dist": 0.18,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.24,
+    "align_rmsd": 0.39,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.27,
+    "align_rmsd": 0.39,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.18,
+    "align_rmsd": 0.36,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.61,
+    "align_rmsd": 0.41,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.3,
+    "align_rmsd": 0.43,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.45,
+    "align_rmsd": 0.42,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2FVD",
+  "ligands": [
+   "LIA"
+  ],
+  "n_lig_atoms": 30,
+  "best_dist": 0.18,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.5,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.31,
+    "align_rmsd": 0.59,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.18,
+    "align_rmsd": 0.59,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 3.22,
+    "align_rmsd": 0.63,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.59,
+    "align_rmsd": 0.52,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.59,
+    "align_rmsd": 0.51,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3E2M",
+  "ligands": [
+   "E2M"
+  ],
+  "n_lig_atoms": 84,
+  "best_dist": 0.18,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.21,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.23,
+    "align_rmsd": 0.28,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.18,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.07,
+    "align_rmsd": 0.35,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 11.17,
+    "align_rmsd": 0.36,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3RHX",
+  "ligands": [
+   "3RH"
+  ],
+  "n_lig_atoms": 42,
+  "best_dist": 0.18,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.2,
+    "align_rmsd": 0.32,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.39,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.28,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.92,
+    "align_rmsd": 0.42,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.18,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.19,
+    "align_rmsd": 0.34,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1E66",
+  "ligands": [
+   "HUX"
+  ],
+  "n_lig_atoms": 21,
+  "best_dist": 0.19,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.24,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.19,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 14.63,
+    "align_rmsd": 0.3,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.57,
+    "align_rmsd": 0.27,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.27,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1W4L",
+  "ligands": [
+   "GL8"
+  ],
+  "n_lig_atoms": 39,
+  "best_dist": 0.19,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.25,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.24,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.23,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.96,
+    "align_rmsd": 0.25,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.7,
+    "align_rmsd": 0.28,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.19,
+    "align_rmsd": 0.27,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4ACM",
+  "ligands": [
+   "7YG"
+  ],
+  "n_lig_atoms": 31,
+  "best_dist": 0.19,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.46,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.19,
+    "align_rmsd": 0.5,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.44,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 35.45,
+    "align_rmsd": 0.55,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.68,
+    "align_rmsd": 0.58,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.53,
+    "align_rmsd": 0.6,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4FGG",
+  "ligands": [
+   "0U5",
+   "NAP"
+  ],
+  "n_lig_atoms": 88,
+  "best_dist": 0.19,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.45,
+    "align_rmsd": 0.32,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.71,
+    "align_rmsd": 0.36,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.19,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 15.03,
+    "align_rmsd": 0.33,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.69,
+    "align_rmsd": 0.32,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.32,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1OYQ",
+  "ligands": [
+   "T87"
+  ],
+  "n_lig_atoms": 39,
+  "best_dist": 0.2,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.2,
+    "align_rmsd": 0.24,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.45,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.55,
+    "align_rmsd": 0.23,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 25.36,
+    "align_rmsd": 0.2,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 11.81,
+    "align_rmsd": 0.23,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 7.97,
+    "align_rmsd": 0.23,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1ZGC",
+  "ligands": [
+   "A2E"
+  ],
+  "n_lig_atoms": 74,
+  "best_dist": 0.2,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.38,
+    "align_rmsd": 0.3,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.29,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.69,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.2,
+    "align_rmsd": 0.3,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.63,
+    "align_rmsd": 0.31,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2R9X",
+  "ligands": [
+   "WH6"
+  ],
+  "n_lig_atoms": 60,
+  "best_dist": 0.2,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 22.41,
+    "align_rmsd": 0.25,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 12.43,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.24,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 6.82,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.2,
+    "align_rmsd": 0.25,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3BQN",
+  "ligands": [
+   "BQN"
+  ],
+  "n_lig_atoms": 78,
+  "best_dist": 0.2,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.2,
+    "align_rmsd": 0.26,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.04,
+    "align_rmsd": 0.33,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.55,
+    "align_rmsd": 0.45,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 6.85,
+    "align_rmsd": 0.35,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3SRQ",
+  "ligands": [
+   "NAP",
+   "Q19"
+  ],
+  "n_lig_atoms": 70,
+  "best_dist": 0.2,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.63,
+    "align_rmsd": 0.25,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.62,
+    "align_rmsd": 0.27,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.2,
+    "align_rmsd": 0.29,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.77,
+    "align_rmsd": 0.38,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 1.07,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.63,
+    "align_rmsd": 0.32,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1GPN",
+  "ligands": [
+   "HUB"
+  ],
+  "n_lig_atoms": 19,
+  "best_dist": 0.21,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.21,
+    "align_rmsd": 0.22,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.76,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.38,
+    "align_rmsd": 0.24,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.24,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1NHZ",
+  "ligands": [
+   "486",
+   "HEZ"
+  ],
+  "n_lig_atoms": 56,
+  "best_dist": 0.21,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.35,
+    "align_rmsd": 0.55,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.48,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.24,
+    "align_rmsd": 0.43,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.75,
+    "align_rmsd": 0.53,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.21,
+    "align_rmsd": 0.42,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.55,
+    "align_rmsd": 0.55,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2CKM",
+  "ligands": [
+   "AA7"
+  ],
+  "n_lig_atoms": 37,
+  "best_dist": 0.21,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.53,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.21,
+    "align_rmsd": 0.23,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.26,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.58,
+    "align_rmsd": 0.26,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.28,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2CHM",
+  "ligands": [
+   "3P4"
+  ],
+  "n_lig_atoms": 32,
+  "best_dist": 0.22,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.32,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.22,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.71,
+    "align_rmsd": 0.41,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.53,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3TQB",
+  "ligands": [
+   "FOL",
+   "NDP"
+  ],
+  "n_lig_atoms": 80,
+  "best_dist": 0.22,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.42,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.22,
+    "align_rmsd": 0.47,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.48,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 11.78,
+    "align_rmsd": 0.44,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.49,
+    "align_rmsd": 0.53,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.54,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1RD4",
+  "ligands": [
+   "L08"
+  ],
+  "n_lig_atoms": 136,
+  "best_dist": 0.23,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.68,
+    "align_rmsd": 0.36,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.37,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.23,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 20.47,
+    "align_rmsd": 0.3,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 2.32,
+    "align_rmsd": 0.31,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.74,
+    "align_rmsd": 0.34,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3IW1",
+  "ligands": [
+   "ASD",
+   "HEM"
+  ],
+  "n_lig_atoms": 64,
+  "best_dist": 0.23,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.45,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.6,
+    "align_rmsd": 0.45,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.25,
+    "align_rmsd": 0.53,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 1.23,
+    "align_rmsd": 0.47,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.8,
+    "align_rmsd": 0.45,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.23,
+    "align_rmsd": 0.49,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1LPG",
+  "ligands": [
+   "IMA"
+  ],
+  "n_lig_atoms": 41,
+  "best_dist": 0.24,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.32,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.3,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.49,
+    "align_rmsd": 0.3,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.33,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.24,
+    "align_rmsd": 0.3,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.44,
+    "align_rmsd": 0.31,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3ERT",
+  "ligands": [
+   "OHT"
+  ],
+  "n_lig_atoms": 29,
+  "best_dist": 0.24,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.24,
+    "align_rmsd": 0.33,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.27,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.27,
+    "align_rmsd": 0.36,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.6,
+    "align_rmsd": 0.34,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.58,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.36,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3IW5",
+  "ligands": [
+   "BOG",
+   "DF3"
+  ],
+  "n_lig_atoms": 79,
+  "best_dist": 0.24,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.31,
+    "align_rmsd": 1.02,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.24,
+    "align_rmsd": 0.95,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.67,
+    "align_rmsd": 0.99,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 2.29,
+    "align_rmsd": 0.97,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 3.18,
+    "align_rmsd": 0.95,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 2.45,
+    "align_rmsd": 0.97,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3SIE",
+  "ligands": [
+   "5BO"
+  ],
+  "n_lig_atoms": 60,
+  "best_dist": 0.24,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.61,
+    "align_rmsd": 0.55,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.61,
+    "align_rmsd": 0.52,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.67,
+    "align_rmsd": 0.36,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.3,
+    "align_rmsd": 0.4,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.24,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.63,
+    "align_rmsd": 0.49,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3D7Z",
+  "ligands": [
+   "CSO",
+   "GK5"
+  ],
+  "n_lig_atoms": 33,
+  "best_dist": 0.25,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.79,
+    "align_rmsd": 0.65,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.69,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.28,
+    "align_rmsd": 0.64,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.73,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.25,
+    "align_rmsd": 0.65,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.82,
+    "align_rmsd": 0.62,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3TT0",
+  "ligands": [
+   "07J"
+  ],
+  "n_lig_atoms": 76,
+  "best_dist": 0.25,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.31,
+    "align_rmsd": 0.72,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.62,
+    "align_rmsd": 0.56,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.62,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 16.01,
+    "align_rmsd": 0.7,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 6.77,
+    "align_rmsd": 0.55,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.25,
+    "align_rmsd": 0.67,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4F65",
+  "ligands": [
+   "0S9"
+  ],
+  "n_lig_atoms": 58,
+  "best_dist": 0.25,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.25,
+    "align_rmsd": 0.6,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.6,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.59,
+    "align_rmsd": 0.81,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 20.36,
+    "align_rmsd": 0.51,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.67,
+    "align_rmsd": 0.7,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.47,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2DS1",
+  "ligands": [
+   "1CD"
+  ],
+  "n_lig_atoms": 30,
+  "best_dist": 0.26,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 30.2,
+    "align_rmsd": 0.35,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.36,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.55,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.45,
+    "align_rmsd": 0.4,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2V96",
+  "ligands": [
+   "CFQ"
+  ],
+  "n_lig_atoms": 84,
+  "best_dist": 0.26,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.59,
+    "align_rmsd": 0.36,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.31,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.57,
+    "align_rmsd": 0.35,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.73,
+    "align_rmsd": 0.33,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.31,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3M6F",
+  "ligands": [
+   "BJZ"
+  ],
+  "n_lig_atoms": 37,
+  "best_dist": 0.26,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.39,
+    "align_rmsd": 0.44,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.86,
+    "align_rmsd": 0.44,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.47,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 8.14,
+    "align_rmsd": 0.52,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.45,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.28,
+    "align_rmsd": 0.48,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3TSF",
+  "ligands": [
+   "5IO"
+  ],
+  "n_lig_atoms": 30,
+  "best_dist": 0.26,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.31,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.32,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.73,
+    "align_rmsd": 0.3,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 29.97,
+    "align_rmsd": 0.33,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 1.11,
+    "align_rmsd": 0.31,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.75,
+    "align_rmsd": 0.34,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4ELE",
+  "ligands": [
+   "31I"
+  ],
+  "n_lig_atoms": 288,
+  "best_dist": 0.26,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.57,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.57,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.26,
+    "align_rmsd": 0.49,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.63,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.54,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.52,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1QKM",
+  "ligands": [
+   "GEN"
+  ],
+  "n_lig_atoms": 20,
+  "best_dist": 0.27,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.27,
+    "align_rmsd": 0.5,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.33,
+    "align_rmsd": 0.49,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.47,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.65,
+    "align_rmsd": 0.53,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.43,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.57,
+    "align_rmsd": 0.51,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1VOT",
+  "ligands": [
+   "HUP"
+  ],
+  "n_lig_atoms": 18,
+  "best_dist": 0.28,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.28,
+    "align_rmsd": 0.27,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.28,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.29,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.83,
+    "align_rmsd": 0.25,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.55,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.28,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1XUJ",
+  "ligands": [
+   "BOZ"
+  ],
+  "n_lig_atoms": 27,
+  "best_dist": 0.28,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.28,
+    "align_rmsd": 0.24,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.53,
+    "align_rmsd": 0.26,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.22,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 15.0,
+    "align_rmsd": 0.21,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 15.02,
+    "align_rmsd": 0.24,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 12.86,
+    "align_rmsd": 0.23,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3HDZ",
+  "ligands": [
+   "PD6"
+  ],
+  "n_lig_atoms": 22,
+  "best_dist": 0.28,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.36,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.42,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.35,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.75,
+    "align_rmsd": 0.39,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 5.8,
+    "align_rmsd": 0.4,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.28,
+    "align_rmsd": 0.36,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1UDT",
+  "ligands": [
+   "VIA"
+  ],
+  "n_lig_atoms": 33,
+  "best_dist": 0.29,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.74,
+    "align_rmsd": 0.42,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.45,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.38,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 1.56,
+    "align_rmsd": 0.36,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 29.0,
+    "align_rmsd": 0.48,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.74,
+    "align_rmsd": 0.42,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2BTS",
+  "ligands": [
+   "U32"
+  ],
+  "n_lig_atoms": 19,
+  "best_dist": 0.29,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 7.76,
+    "align_rmsd": 0.77,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.69,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.75,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 32.07,
+    "align_rmsd": 0.62,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 5.93,
+    "align_rmsd": 0.65,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 2.94,
+    "align_rmsd": 0.66,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3BQM",
+  "ligands": [
+   "BQM"
+  ],
+  "n_lig_atoms": 64,
+  "best_dist": 0.29,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.65,
+    "align_rmsd": 0.27,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.27,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.49,
+    "align_rmsd": 0.36,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.97,
+    "align_rmsd": 0.44,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 1.16,
+    "align_rmsd": 0.36,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3M08",
+  "ligands": [
+   "NAP",
+   "RAR"
+  ],
+  "n_lig_atoms": 84,
+  "best_dist": 0.29,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.62,
+    "align_rmsd": 0.27,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.29,
+    "align_rmsd": 0.27,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.29,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.39,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.83,
+    "align_rmsd": 0.28,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.7,
+    "align_rmsd": 0.38,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1FGI",
+  "ligands": [
+   "SU1"
+  ],
+  "n_lig_atoms": 44,
+  "best_dist": 0.31,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.38,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.31,
+    "align_rmsd": 0.42,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.41,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 17.25,
+    "align_rmsd": 0.37,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.33,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.67,
+    "align_rmsd": 0.34,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1XDG",
+  "ligands": [
+   "AB8"
+  ],
+  "n_lig_atoms": 86,
+  "best_dist": 0.31,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.34,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.31,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 3.03,
+    "align_rmsd": 0.32,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 1.6,
+    "align_rmsd": 0.4,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.72,
+    "align_rmsd": 0.37,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1XOZ",
+  "ligands": [
+   "CIA"
+  ],
+  "n_lig_atoms": 29,
+  "best_dist": 0.31,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.33,
+    "align_rmsd": 0.27,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.31,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.38,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.58,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.3,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2YIX",
+  "ligands": [
+   "YIX"
+  ],
+  "n_lig_atoms": 26,
+  "best_dist": 0.31,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.69,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.62,
+    "align_rmsd": 0.67,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.57,
+    "align_rmsd": 0.66,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.69,
+    "align_rmsd": 0.63,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.35,
+    "align_rmsd": 0.62,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.31,
+    "align_rmsd": 0.69,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1W76",
+  "ligands": [
+   "GNT"
+  ],
+  "n_lig_atoms": 42,
+  "best_dist": 0.32,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.32,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.32,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.63,
+    "align_rmsd": 0.31,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.32,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.77,
+    "align_rmsd": 0.3,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2R3P",
+  "ligands": [
+   "3SC",
+   "CSD"
+  ],
+  "n_lig_atoms": 36,
+  "best_dist": 0.32,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.32,
+    "align_rmsd": 0.31,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.44,
+    "align_rmsd": 0.28,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.53,
+    "align_rmsd": 0.37,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.62,
+    "align_rmsd": 0.32,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 11.19,
+    "align_rmsd": 0.37,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.47,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4F64",
+  "ligands": [
+   "0S8"
+  ],
+  "n_lig_atoms": 52,
+  "best_dist": 0.32,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.38,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.32,
+    "align_rmsd": 0.37,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.93,
+    "align_rmsd": 0.37,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.37,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.4,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4ZC9",
+  "ligands": [
+   "4MW"
+  ],
+  "n_lig_atoms": 55,
+  "best_dist": 0.32,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.44,
+    "align_rmsd": 0.38,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.33,
+    "align_rmsd": 0.37,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.32,
+    "align_rmsd": 0.38,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.64,
+    "align_rmsd": 0.39,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.49,
+    "align_rmsd": 0.36,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.66,
+    "align_rmsd": 0.31,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1L2S",
+  "ligands": [
+   "STC"
+  ],
+  "n_lig_atoms": 57,
+  "best_dist": 0.34,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.38,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.84,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 7.1,
+    "align_rmsd": 0.28,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.3,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.31,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 1.17,
+    "align_rmsd": 0.3,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2ZB0",
+  "ligands": [
+   "GK3"
+  ],
+  "n_lig_atoms": 30,
+  "best_dist": 0.34,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.6,
+    "align_rmsd": 0.52,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.5,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.48,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.45,
+    "align_rmsd": 0.45,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.42,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.39,
+    "align_rmsd": 0.42,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4NK9",
+  "ligands": [
+   "2K5"
+  ],
+  "n_lig_atoms": 64,
+  "best_dist": 0.34,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.42,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.34,
+    "align_rmsd": 0.43,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.45,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.06,
+    "align_rmsd": 0.57,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 7.61,
+    "align_rmsd": 0.49,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.46,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1CKP",
+  "ligands": [
+   "PVB"
+  ],
+  "n_lig_atoms": 18,
+  "best_dist": 0.35,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.41,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.43,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.35,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 32.65,
+    "align_rmsd": 0.48,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 15.34,
+    "align_rmsd": 0.5,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.75,
+    "align_rmsd": 0.44,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1PXN",
+  "ligands": [
+   "CK6"
+  ],
+  "n_lig_atoms": 22,
+  "best_dist": 0.35,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.7,
+    "align_rmsd": 0.68,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.81,
+    "align_rmsd": 0.68,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.35,
+    "align_rmsd": 0.72,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 16.91,
+    "align_rmsd": 0.69,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.84,
+    "align_rmsd": 0.72,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.85,
+    "align_rmsd": 0.67,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1H22",
+  "ligands": [
+   "E10"
+  ],
+  "n_lig_atoms": 34,
+  "best_dist": 0.36,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.38,
+    "align_rmsd": 0.24,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.39,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.25,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.67,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.25,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2IOK",
+  "ligands": [
+   "IOK"
+  ],
+  "n_lig_atoms": 60,
+  "best_dist": 0.36,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.58,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.52,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.36,
+    "align_rmsd": 0.51,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.61,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.64,
+    "align_rmsd": 0.61,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.61,
+    "align_rmsd": 0.56,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1KZN",
+  "ligands": [
+   "CBN"
+  ],
+  "n_lig_atoms": 49,
+  "best_dist": 0.37,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.52,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.54,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.38,
+    "align_rmsd": 0.54,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 20.87,
+    "align_rmsd": 0.49,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.52,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 8.91,
+    "align_rmsd": 0.49,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1XL2",
+  "ligands": [
+   "189"
+  ],
+  "n_lig_atoms": 41,
+  "best_dist": 0.37,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.37,
+    "align_rmsd": 0.72,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.91,
+    "align_rmsd": 0.66,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 1.1,
+    "align_rmsd": 0.66,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 20.14,
+    "align_rmsd": 0.71,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 12.62,
+    "align_rmsd": 0.84,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 15.52,
+    "align_rmsd": 0.73,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2H44",
+  "ligands": [
+   "7CA"
+  ],
+  "n_lig_atoms": 37,
+  "best_dist": 0.38,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.49,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.41,
+    "align_rmsd": 0.49,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.38,
+    "align_rmsd": 0.58,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 26.28,
+    "align_rmsd": 0.46,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.52,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.42,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1XGJ",
+  "ligands": [
+   "HTC"
+  ],
+  "n_lig_atoms": 44,
+  "best_dist": 0.39,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 12.69,
+    "align_rmsd": 0.35,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.61,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.69,
+    "align_rmsd": 0.27,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.39,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.77,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1H00",
+  "ligands": [
+   "FAP",
+   "FCP"
+  ],
+  "n_lig_atoms": 60,
+  "best_dist": 0.4,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.39,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.41,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.37,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 22.06,
+    "align_rmsd": 0.51,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.78,
+    "align_rmsd": 0.53,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.47,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1IEL",
+  "ligands": [
+   "CAZ"
+  ],
+  "n_lig_atoms": 62,
+  "best_dist": 0.4,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 12.58,
+    "align_rmsd": 0.33,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.33,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 11.12,
+    "align_rmsd": 0.32,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 9.84,
+    "align_rmsd": 0.3,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.76,
+    "align_rmsd": 0.3,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.69,
+    "align_rmsd": 0.34,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1O07",
+  "ligands": [
+   "MXG"
+  ],
+  "n_lig_atoms": 80,
+  "best_dist": 0.4,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 12.75,
+    "align_rmsd": 0.31,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.33,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.35,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 1.34,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.9,
+    "align_rmsd": 0.32,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.31,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1V2R",
+  "ligands": [
+   "ANH"
+  ],
+  "n_lig_atoms": 30,
+  "best_dist": 0.4,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.4,
+    "align_rmsd": 0.27,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.27,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.27,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.21,
+    "align_rmsd": 0.27,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 8.61,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 14.97,
+    "align_rmsd": 0.31,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1K1M",
+  "ligands": [
+   "FD4"
+  ],
+  "n_lig_atoms": 36,
+  "best_dist": 0.42,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.48,
+    "align_rmsd": 0.3,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.42,
+    "align_rmsd": 0.29,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 2.09,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 17.92,
+    "align_rmsd": 0.26,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 19.59,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2ZAZ",
+  "ligands": [
+   "GK1"
+  ],
+  "n_lig_atoms": 26,
+  "best_dist": 0.43,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.7,
+    "align_rmsd": 0.41,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.94,
+    "align_rmsd": 0.46,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 1.74,
+    "align_rmsd": 0.51,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.43,
+    "align_rmsd": 0.36,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.39,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1RKP",
+  "ligands": [
+   "IBM"
+  ],
+  "n_lig_atoms": 16,
+  "best_dist": 0.44,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.46,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.44,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.67,
+    "align_rmsd": 0.28,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 3.27,
+    "align_rmsd": 0.26,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 1.2,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.77,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3TFU",
+  "ligands": [
+   "PL8"
+  ],
+  "n_lig_atoms": 54,
+  "best_dist": 0.44,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.76,
+    "align_rmsd": 0.43,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 2.88,
+    "align_rmsd": 0.47,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.44,
+    "align_rmsd": 0.47,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 17.92,
+    "align_rmsd": 0.4,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 1.07,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.49,
+    "align_rmsd": 0.42,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2O7N",
+  "ligands": [
+   "2O7"
+  ],
+  "n_lig_atoms": 28,
+  "best_dist": 0.45,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.45,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.45,
+    "align_rmsd": 0.44,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.74,
+    "align_rmsd": 0.4,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 8.67,
+    "align_rmsd": 0.43,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.46,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.69,
+    "align_rmsd": 0.45,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1QBO",
+  "ligands": [
+   "711"
+  ],
+  "n_lig_atoms": 34,
+  "best_dist": 0.47,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.47,
+    "align_rmsd": 0.24,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.24,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.59,
+    "align_rmsd": 0.25,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 2.64,
+    "align_rmsd": 0.25,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 8.28,
+    "align_rmsd": 0.25,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 3.82,
+    "align_rmsd": 0.24,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1MY8",
+  "ligands": [
+   "SM3"
+  ],
+  "n_lig_atoms": 38,
+  "best_dist": 0.49,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 22.14,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.49,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 13.62,
+    "align_rmsd": 0.28,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 0.85,
+    "align_rmsd": 0.31,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.76,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.61,
+    "align_rmsd": 0.28,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4DUH",
+  "ligands": [
+   "RLI"
+  ],
+  "n_lig_atoms": 52,
+  "best_dist": 0.5,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.5,
+    "align_rmsd": 0.5,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.65,
+    "align_rmsd": 0.51,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.77,
+    "align_rmsd": 0.6,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 21.77,
+    "align_rmsd": 0.55,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.93,
+    "align_rmsd": 0.6,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 13.5,
+    "align_rmsd": 0.52,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1A9U",
+  "ligands": [
+   "SB2"
+  ],
+  "n_lig_atoms": 27,
+  "best_dist": 0.51,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.43,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.62,
+    "align_rmsd": 0.51,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.58,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 4.43,
+    "align_rmsd": 0.46,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 1.44,
+    "align_rmsd": 0.54,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 1.45,
+    "align_rmsd": 0.55,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3SA2",
+  "ligands": [
+   "7DR",
+   "NAP"
+  ],
+  "n_lig_atoms": 150,
+  "best_dist": 0.51,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.63,
+    "align_rmsd": 0.37,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.51,
+    "align_rmsd": 0.36,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.54,
+    "align_rmsd": 0.38,
+    "n_mol": 5
+   },
+   "ethanol1": {},
+   "ethanol3": {
+    "min_dist": 16.47,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.38,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1T9S",
+  "ligands": [
+   "5GP"
+  ],
+  "n_lig_atoms": 48,
+  "best_dist": 0.52,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 1.53,
+    "align_rmsd": 0.54,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.52,
+    "align_rmsd": 0.59,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.68,
+    "align_rmsd": 0.54,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 3.61,
+    "align_rmsd": 0.56,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.72,
+    "align_rmsd": 0.55,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 2.89,
+    "align_rmsd": 0.57,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1XP0",
+  "ligands": [
+   "VDN"
+  ],
+  "n_lig_atoms": 34,
+  "best_dist": 0.56,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.58,
+    "align_rmsd": 0.35,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.57,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.56,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 33.81,
+    "align_rmsd": 0.32,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 3.89,
+    "align_rmsd": 0.35,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 3.54,
+    "align_rmsd": 0.42,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2XMY",
+  "ligands": [
+   "CDK"
+  ],
+  "n_lig_atoms": 29,
+  "best_dist": 0.57,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 0.57,
+    "align_rmsd": 0.51,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 0.65,
+    "align_rmsd": 0.5,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.69,
+    "align_rmsd": 0.51,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 30.65,
+    "align_rmsd": 0.5,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 16.01,
+    "align_rmsd": 0.44,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.72,
+    "align_rmsd": 0.6,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4OLG",
+  "ligands": [
+   "2TV"
+  ],
+  "n_lig_atoms": 40,
+  "best_dist": 0.59,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 22.4,
+    "align_rmsd": 0.28,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 14.35,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 15.46,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 5.58,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 3.21,
+    "align_rmsd": 0.28,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.59,
+    "align_rmsd": 0.25,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1FSY",
+  "ligands": [
+   "105"
+  ],
+  "n_lig_atoms": 40,
+  "best_dist": 0.66,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 13.17,
+    "align_rmsd": 0.22,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 13.45,
+    "align_rmsd": 0.22,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.66,
+    "align_rmsd": 0.23,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 1.31,
+    "align_rmsd": 0.23,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.72,
+    "align_rmsd": 0.24,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 1.44,
+    "align_rmsd": 0.23,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2HDU",
+  "ligands": [
+   "F12"
+  ],
+  "n_lig_atoms": 96,
+  "best_dist": 0.72,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 8.23,
+    "align_rmsd": 0.26,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 2.19,
+    "align_rmsd": 0.26,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 2.28,
+    "align_rmsd": 0.28,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 7.45,
+    "align_rmsd": 0.25,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 0.72,
+    "align_rmsd": 0.26,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 0.97,
+    "align_rmsd": 0.25,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3K22",
+  "ligands": [
+   "JZR",
+   "JZS"
+  ],
+  "n_lig_atoms": 126,
+  "best_dist": 0.8,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 15.95,
+    "align_rmsd": 4.51,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 7.31,
+    "align_rmsd": 4.41,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 0.8,
+    "align_rmsd": 4.53,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 8.32,
+    "align_rmsd": 4.45,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 7.91,
+    "align_rmsd": 4.44,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 7.81,
+    "align_rmsd": 4.44,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1LL5",
+  "ligands": [
+   "IM2"
+  ],
+  "n_lig_atoms": 40,
+  "best_dist": 1.31,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 22.47,
+    "align_rmsd": 0.29,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 14.53,
+    "align_rmsd": 0.29,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 3.96,
+    "align_rmsd": 0.27,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 1.31,
+    "align_rmsd": 0.27,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 3.22,
+    "align_rmsd": 0.27,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 2.44,
+    "align_rmsd": 0.26,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3K23",
+  "ligands": [
+   "JZN"
+  ],
+  "n_lig_atoms": 141,
+  "best_dist": 1.35,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 11.35,
+    "align_rmsd": 3.91,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 2.16,
+    "align_rmsd": 3.94,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 1.35,
+    "align_rmsd": 3.89,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 16.29,
+    "align_rmsd": 3.92,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 11.51,
+    "align_rmsd": 3.93,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 3.0,
+    "align_rmsd": 3.91,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1AJ6",
+  "ligands": [
+   "NOV"
+  ],
+  "n_lig_atoms": 44,
+  "best_dist": 1.37,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 1.53,
+    "align_rmsd": 0.54,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 1.37,
+    "align_rmsd": 0.56,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 1.66,
+    "align_rmsd": 0.62,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 20.82,
+    "align_rmsd": 0.57,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 2.96,
+    "align_rmsd": 0.61,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 12.37,
+    "align_rmsd": 0.48,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1KJR",
+  "ligands": [
+   "BEK"
+  ],
+  "n_lig_atoms": 15,
+  "best_dist": 1.99,
+  "verdict": "confirmed",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 20.85,
+    "align_rmsd": 0.14,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 1.99,
+    "align_rmsd": 0.16,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 2.06,
+    "align_rmsd": 0.15,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 4.48,
+    "align_rmsd": 0.12,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 4.04,
+    "align_rmsd": 0.13,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 4.1,
+    "align_rmsd": 0.14,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3LV2",
+  "ligands": [
+   "PLP",
+   "SFG"
+  ],
+  "n_lig_atoms": 57,
+  "best_dist": 2.65,
+  "verdict": "partial",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 3.21,
+    "align_rmsd": 0.37,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 5.81,
+    "align_rmsd": 0.44,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 2.65,
+    "align_rmsd": 0.42,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 6.46,
+    "align_rmsd": 0.35,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 10.71,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 3.48,
+    "align_rmsd": 0.41,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1XUO",
+  "ligands": [
+   "LA1"
+  ],
+  "n_lig_atoms": 40,
+  "best_dist": 4.8,
+  "verdict": "partial",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 25.93,
+    "align_rmsd": 0.38,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 26.11,
+    "align_rmsd": 0.34,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 22.04,
+    "align_rmsd": 0.33,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 26.53,
+    "align_rmsd": 0.35,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 4.8,
+    "align_rmsd": 0.38,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 13.58,
+    "align_rmsd": 0.34,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3E7C",
+  "ligands": [
+   "866"
+  ],
+  "n_lig_atoms": 74,
+  "best_dist": 6.29,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 16.91,
+    "align_rmsd": 14.37,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 10.35,
+    "align_rmsd": 14.66,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 6.29,
+    "align_rmsd": 14.49,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.66,
+    "align_rmsd": 14.24,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 12.74,
+    "align_rmsd": 14.22,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 7.35,
+    "align_rmsd": 11.63,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1F0R",
+  "ligands": [
+   "815"
+  ],
+  "n_lig_atoms": 31,
+  "best_dist": 7.19,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 34.46,
+    "align_rmsd": 4.21,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 27.12,
+    "align_rmsd": 4.19,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 8.34,
+    "align_rmsd": 4.18,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 35.11,
+    "align_rmsd": 4.16,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 7.19,
+    "align_rmsd": 4.18,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 7.76,
+    "align_rmsd": 4.17,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1FM6",
+  "ligands": [
+   "9CR",
+   "BRL"
+  ],
+  "n_lig_atoms": 94,
+  "best_dist": 7.33,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 7.33,
+    "align_rmsd": 3.7,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 8.44,
+    "align_rmsd": 3.74,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 8.5,
+    "align_rmsd": 3.73,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 18.19,
+    "align_rmsd": 3.67,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 11.25,
+    "align_rmsd": 3.71,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 16.53,
+    "align_rmsd": 3.7,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3ERD",
+  "ligands": [
+   "DES"
+  ],
+  "n_lig_atoms": 40,
+  "best_dist": 7.6,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 7.92,
+    "align_rmsd": 2.64,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 7.6,
+    "align_rmsd": 2.58,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 7.62,
+    "align_rmsd": 2.7,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 9.82,
+    "align_rmsd": 2.6,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 11.92,
+    "align_rmsd": 3.06,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 14.96,
+    "align_rmsd": 3.21,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4P6W",
+  "ligands": [
+   "MOF"
+  ],
+  "n_lig_atoms": 35,
+  "best_dist": 7.72,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 24.35,
+    "align_rmsd": 4.87,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 17.0,
+    "align_rmsd": 4.82,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 17.09,
+    "align_rmsd": 4.86,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 17.83,
+    "align_rmsd": 4.84,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 13.49,
+    "align_rmsd": 4.88,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 7.72,
+    "align_rmsd": 4.83,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2Y7X",
+  "ligands": [
+   "MZA"
+  ],
+  "n_lig_atoms": 32,
+  "best_dist": 8.35,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 32.31,
+    "align_rmsd": 4.18,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 25.96,
+    "align_rmsd": 4.08,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 12.4,
+    "align_rmsd": 4.05,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 31.76,
+    "align_rmsd": 4.03,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 31.49,
+    "align_rmsd": 4.03,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 8.35,
+    "align_rmsd": 4.02,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3KL6",
+  "ligands": [
+   "443"
+  ],
+  "n_lig_atoms": 32,
+  "best_dist": 8.54,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 33.62,
+    "align_rmsd": 4.22,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 26.21,
+    "align_rmsd": 4.21,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 8.54,
+    "align_rmsd": 4.22,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 33.23,
+    "align_rmsd": 4.26,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 30.28,
+    "align_rmsd": 4.29,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 10.66,
+    "align_rmsd": 4.19,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2UWP",
+  "ligands": [
+   "894"
+  ],
+  "n_lig_atoms": 28,
+  "best_dist": 10.08,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 30.93,
+    "align_rmsd": 4.02,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 15.15,
+    "align_rmsd": 4.17,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 13.98,
+    "align_rmsd": 4.16,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 32.16,
+    "align_rmsd": 3.99,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 14.38,
+    "align_rmsd": 4.14,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 10.08,
+    "align_rmsd": 4.01,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2J94",
+  "ligands": [
+   "G15"
+  ],
+  "n_lig_atoms": 31,
+  "best_dist": 11.59,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 31.27,
+    "align_rmsd": 4.01,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 24.81,
+    "align_rmsd": 4.02,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 11.95,
+    "align_rmsd": 4.02,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 31.57,
+    "align_rmsd": 3.98,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 22.38,
+    "align_rmsd": 4.01,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 11.59,
+    "align_rmsd": 4.01,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1KSN",
+  "ligands": [
+   "FXV"
+  ],
+  "n_lig_atoms": 33,
+  "best_dist": 12.58,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 34.64,
+    "align_rmsd": 4.17,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 17.27,
+    "align_rmsd": 4.26,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 12.58,
+    "align_rmsd": 4.25,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 35.51,
+    "align_rmsd": 4.17,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 25.51,
+    "align_rmsd": 4.25,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 15.52,
+    "align_rmsd": 4.14,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2VH6",
+  "ligands": [
+   "GSV"
+  ],
+  "n_lig_atoms": 35,
+  "best_dist": 12.58,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 32.91,
+    "align_rmsd": 4.37,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 12.58,
+    "align_rmsd": 4.36,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 31.42,
+    "align_rmsd": 4.37,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 34.12,
+    "align_rmsd": 4.39,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 33.34,
+    "align_rmsd": 4.37,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 14.76,
+    "align_rmsd": 4.37,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1K74",
+  "ligands": [
+   "544",
+   "9CR"
+  ],
+  "n_lig_atoms": 60,
+  "best_dist": 14.23,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 31.06,
+    "align_rmsd": 3.85,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 22.99,
+    "align_rmsd": 3.85,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 23.39,
+    "align_rmsd": 3.86,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 31.65,
+    "align_rmsd": 3.84,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 14.23,
+    "align_rmsd": 3.85,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 20.12,
+    "align_rmsd": 3.85,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "2J34",
+  "ligands": [
+   "GS6"
+  ],
+  "n_lig_atoms": 30,
+  "best_dist": 14.32,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 32.63,
+    "align_rmsd": 4.17,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 14.32,
+    "align_rmsd": 4.16,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 25.15,
+    "align_rmsd": 4.15,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 33.97,
+    "align_rmsd": 4.15,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 28.42,
+    "align_rmsd": 4.16,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 18.73,
+    "align_rmsd": 4.16,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4LSJ",
+  "ligands": [
+   "LSJ"
+  ],
+  "n_lig_atoms": 62,
+  "best_dist": 14.49,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 37.16,
+    "align_rmsd": 13.03,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 26.99,
+    "align_rmsd": 13.57,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 20.47,
+    "align_rmsd": 13.05,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 17.89,
+    "align_rmsd": 12.4,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 18.41,
+    "align_rmsd": 13.43,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 14.49,
+    "align_rmsd": 13.14,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "3BQD",
+  "ligands": [
+   "DAY"
+  ],
+  "n_lig_atoms": 36,
+  "best_dist": 17.1,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 42.36,
+    "align_rmsd": 13.22,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 28.4,
+    "align_rmsd": 13.28,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 32.19,
+    "align_rmsd": 13.83,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 46.68,
+    "align_rmsd": 12.75,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 17.1,
+    "align_rmsd": 12.41,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 23.07,
+    "align_rmsd": 12.15,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "4CSJ",
+  "ligands": [
+   "NN7"
+  ],
+  "n_lig_atoms": 33,
+  "best_dist": 20.41,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 36.91,
+    "align_rmsd": 4.4,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 34.19,
+    "align_rmsd": 4.4,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 33.34,
+    "align_rmsd": 4.35,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 37.47,
+    "align_rmsd": 4.37,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 20.41,
+    "align_rmsd": 4.37,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 24.97,
+    "align_rmsd": 4.44,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1FM9",
+  "ligands": [
+   "570",
+   "9CR"
+  ],
+  "n_lig_atoms": 63,
+  "best_dist": 21.95,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 30.17,
+    "align_rmsd": 3.87,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 29.27,
+    "align_rmsd": 3.85,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 22.34,
+    "align_rmsd": 3.87,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 25.73,
+    "align_rmsd": 3.84,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 24.4,
+    "align_rmsd": 3.85,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 21.95,
+    "align_rmsd": 3.87,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1M2Z",
+  "ligands": [
+   "BOG",
+   "DEX"
+  ],
+  "n_lig_atoms": 101,
+  "best_dist": 23.37,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 37.58,
+    "align_rmsd": 3.67,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 33.73,
+    "align_rmsd": 3.47,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 34.67,
+    "align_rmsd": 3.64,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 36.04,
+    "align_rmsd": 3.64,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 34.83,
+    "align_rmsd": 3.66,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 23.37,
+    "align_rmsd": 3.77,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1LJN",
+  "ligands": [],
+  "n_lig_atoms": 0,
+  "best_dist": 99.9,
+  "verdict": "no-ligand",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.44,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.44,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.49,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.46,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.43,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.45,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1LZB",
+  "ligands": [],
+  "n_lig_atoms": 0,
+  "best_dist": 99.9,
+  "verdict": "no-ligand",
+  "conditions": {
+   "phenol1": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.21,
+    "n_mol": 1
+   },
+   "phenol3": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.21,
+    "n_mol": 3
+   },
+   "phenol5": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.25,
+    "n_mol": 5
+   },
+   "ethanol1": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.21,
+    "n_mol": 1
+   },
+   "ethanol3": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.21,
+    "n_mol": 3
+   },
+   "ethanol5": {
+    "min_dist": 99.9,
+    "align_rmsd": 0.22,
+    "n_mol": 5
+   }
+  }
+ },
+ {
+  "id": "1P4G",
+  "ligands": [
+   "CGF",
+   "PLP"
+  ],
+  "n_lig_atoms": 32,
+  "best_dist": null,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {},
+   "phenol3": {},
+   "phenol5": {},
+   "ethanol1": {},
+   "ethanol3": {},
+   "ethanol5": {}
+  }
+ },
+ {
+  "id": "3MRT",
+  "ligands": [
+   "12E",
+   "LLP"
+  ],
+  "n_lig_atoms": 70,
+  "best_dist": null,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {},
+   "phenol3": {},
+   "phenol5": {},
+   "ethanol1": {},
+   "ethanol3": {},
+   "ethanol5": {}
+  }
+ },
+ {
+  "id": "3NP9",
+  "ligands": [
+   "LLP",
+   "Z2T"
+  ],
+  "n_lig_atoms": 45,
+  "best_dist": null,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {},
+   "phenol3": {},
+   "phenol5": {},
+   "ethanol1": {},
+   "ethanol3": {},
+   "ethanol5": {}
+  }
+ },
+ {
+  "id": "3T3G",
+  "ligands": [
+   "GPU",
+   "LLP"
+  ],
+  "n_lig_atoms": 44,
+  "best_dist": null,
+  "verdict": "miss",
+  "conditions": {
+   "phenol1": {},
+   "phenol3": {},
+   "phenol5": {},
+   "ethanol1": {},
+   "ethanol3": {},
+   "ethanol5": {}
+  }
+ }
+]
